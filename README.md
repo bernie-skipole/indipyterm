@@ -20,10 +20,6 @@ uvx indipyterm
 
 The client is typically run from a virtual environment with
 
-indipyterm [options]
-
-or with
-
 python3 -m indipyterm [options]
 
 The package help is:
@@ -51,6 +47,18 @@ and showing one device:
 
 This terminal should work with any INDI service, however associated packages by the same author are:
 
+## indipydriver
+
+Package with classes used to create INDI drivers.
+
+These are used with your code to control or read your instruments and interface with an INDI server.
+
+https://github.com/bernie-skipole/indipydriver
+
+https://pypi.org/project/indipydriver
+
+https://indipydriver.readthedocs.io
+
 ## indipyserver
 
 A Python INDI server, serves INDI drivers on a port.
@@ -61,15 +69,13 @@ https://pypi.org/project/indipyserver/
 
 https://indipyserver.readthedocs.io
 
-## indipydriver
+## indipygui
 
-Package with classes used to create INDI drivers.
+Tkinter based GUI client. Connects to an INDI serving port and displays your instrument controls.
 
-https://github.com/bernie-skipole/indipydriver
+https://github.com/bernie-skipole/indipygui
 
-https://pypi.org/project/indipydriver
-
-https://indipydriver.readthedocs.io
+https://pypi.org/project/indipygui
 
 ## indipyweb
 
@@ -78,4 +84,14 @@ Web server and INDI client, connects to an INDI serving port, and serves client 
 https://github.com/bernie-skipole/indipyweb
 
 https://pypi.org/project/indipyweb
+
+## indipyclient
+
+Package with classes used to create INDI clients or instrument controlling scripts.
+
+https://github.com/bernie-skipole/indipyclient
+
+https://pypi.org/project/indipyclient
+
+https://indipyclient.readthedocs.io
 
